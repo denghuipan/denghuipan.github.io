@@ -2,7 +2,7 @@
 
 Personal academic website: **https://denghuipan.github.io**
 
-I am a Ph.D. student in Electrical and Computer Engineering at the University of California, Santa Cruz, working with Prof. Holger Schmidt in the Applied Optics Group. My research focuses on chip-scale spectrometers, deep-learning-based spectral reconstruction, astrophotonics, integrated optofluidics, and ultrafast fiber lasers.
+I am a Ph.D. candidate in Electrical and Computer Engineering at the University of California, Santa Cruz, working with Prof. Holger Schmidt in the Applied Optics Group. My research focuses on chip-scale spectrometers, deep-learning-based spectral reconstruction, astrophotonics, integrated optofluidics, and ultrafast fiber lasers.
 
 - Email: dpan13@ucsc.edu
 - Google Scholar: https://scholar.google.com/citations?user=YOWLTwcAAAAJ
