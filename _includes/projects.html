@@ -31,6 +31,21 @@
       - <span class="project-tagline">{{ project.tagline }}</span>
       {% endif %}
 
+      {% if project.figures %}
+      <div class="project-figures">
+        {% for fig in project.figures %}
+        <figure class="project-figure"{% if fig.width %} style="width: {{ fig.width }}px;"{% endif %}>
+          <a href="{{ fig.src | relative_url }}" target="_blank" rel="noopener">
+            <img src="{{ fig.src | relative_url }}" alt="{{ fig.alt | default: project.title | escape }}" loading="lazy"{% if fig.width %} style="width: 100%;"{% endif %}>
+          </a>
+          {% if fig.caption %}
+          <figcaption>{{ fig.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+          {% endif %}
+        </figure>
+        {% endfor %}
+      </div><!--//project-figures-->
+      {% endif %}
+
     </div><!--//item-->
   {% endfor %}
 

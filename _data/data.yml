@@ -147,10 +147,18 @@ projects:
       - title: Engineering of Efficient SMF Coupling for Lick Observatory's Shane-3m Telescope Adaptive Optics System
         link: "https://news.ucsc.edu/2025/12/kavli-astrophotonics-award/"
         tagline: "September 2024–Present. Applied Optics Group & Lick Observatory (University of California Observatories), University of California, Santa Cruz. Investigated single-mode fiber (SMF) coupling in the Lick Observatory ShaneAO system, addressing engineering challenges in astronomical light injection. Developed and implemented an SMF coupling strategy for telescopes based on the APALO (Astrophotonic Advancement at Lick Observatory) platform, with optimization in the visible spectrum. Enhanced coupling efficiency and established a robust experimental scheme to support future astronomical optics research."
+        figures:
+          - src: /assets/images/projects/apalo-pl-disk-imaging.jpg
+            width: 380
+            caption: "Photonic-lantern (PL) enabled disk imaging: injected disk vs. PL-recovered disk."
 
       - title: Research on MIMAS (Multimodal Interference Miniaturized Astrophotonic Spectrometer)
         link: "https://news.ucsc.edu/2024/10/schmidt-bundy-24/"
         tagline: "September 2024–Present. Applied Optics Group & Lick Observatory (University of California Observatories), University of California, Santa Cruz. Developed a chip-scale multimode interference (MMI) waveguide spectrometer optimized for ultra-low-light astrophysical applications, achieving enhanced sensitivity and compact integration. Collected MMI patterns from the chip using both narrowband and broadband light sources to generate training data for the CNN-based model for spectral reconstruction. Applied the MMI spectrometer in the ShaneAO system at Lick Observatory to measure the spectra of stars."
+        figures:
+          - src: /assets/images/projects/mimas-mmi-simulation.jpg
+            width: 500
+            caption: "Multimode interference in the MMI waveguide: different wavelengths (red, green) form different interference patterns, which encode the input spectrum."
 
       - title: Deep Learning for Spectral Reconstruction with Multimode Interference (MMI) Chips
         tagline: "This project introduces a novel computational spectrometer that leverages a multimode interference (MMI)
@@ -168,6 +176,10 @@ Evolution (NPE) for mode-locking in a Polarization-Maintaining (PM) erbium-doped
 novelty of this work lies in the incorporation of a novel wavelength-division multiplexer (WDM) collimator
 integrated device, contributing to a more compact laser architecture. The resultant laser demonstrates
 stable output of ultrashort pulses at a repetition rate of 60.9 MHz."
+        figures:
+          - src: /assets/images/projects/pm-npe-linear-laser.png
+            width: 874
+            caption: "(a) Linear all-PM NPE mode-locked fiber laser with the WDM-collimator and a 4.8 cm free-space section; (b) polarization evolution in the PM fiber with Faraday-mirror reflection."
 
       - title: Research on Transient Dynamics of Dissipative Solitons in Mode-locked Fiber Lasers
         link: "https://opg.optica.org/ao/abstract.cfm?uri=ao-62-22-5946"
@@ -178,6 +190,10 @@ spectral broadening, soliton explosion, and stable mode-locking state. Notably, 
 phase, the existence of dissipative rogue waves was discovered. This finding significantly contributes to
 comprehending the evolutionary dynamics of dissipative soliton formation within nonlinear dissipative
 systems."
+        figures:
+          - src: /assets/images/projects/dissipative-soliton-buildup.png
+            width: 220
+            caption: "Real-time TS-DFT measurement of dissipative-soliton build-up."
 
       - title: Research on Ultra-compact Femtosecond Fiber Laser Product
         tagline: "This project aims to transition the research-oriented, dispersion-managed, polarization-maintaining,
@@ -210,6 +226,10 @@ a single-mode fiber. The measured modulation depth and saturation peak power wer
 rate of 33.3 MHz. Compared to traditional nonlinear polarization evolution (NPE) mode-locking in
 non-polarization-maintaining fiber lasers, this laser exhibited superior optical performance metrics,
 including spectral bandwidth, pulse duration, and stability."
+        figures:
+          - src: /assets/images/projects/multimode-interference-sa-setup.png
+            width: 578
+            caption: "Nonlinear transmission measurement of the reflective multimode-interference saturable absorber (SA); inset: multimode interference inside the SA."
 
 
 
