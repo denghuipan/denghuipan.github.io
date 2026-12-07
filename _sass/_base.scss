@@ -186,19 +186,14 @@ p {
       margin-bottom: 15px;
     }
     .project-figures {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
       margin: 12px 0 28px;
     }
     .project-figure {
-      flex: 0 1 auto;
-      max-width: 100%;
-      margin: 0;
+      width: 100%;
+      margin: 0 0 16px;
       img {
         display: block;
-        width: auto;
-        max-width: 100%;
+        width: 100%;
         height: auto;
         border: 1px solid $divider;
         border-radius: 4px;
